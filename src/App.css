@@ -14,7 +14,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(-45deg, #6a11cb, #2575fc, #00c6ff, #7f00ff);
+    background: linear-gradient(-45deg, #6a11cb, #ffa621, #fff756, #8613c4);
     background-size: 400% 400%;
     animation: bgMove 12s ease infinite;
 }
@@ -100,7 +100,7 @@ h1{
 .form button{
     border:none;
     border-radius:12px;
-    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    background:linear-gradient(135deg,#00c6ff,#97c6ff);
     color:white;
     cursor:pointer;
     font-size:16px;
@@ -110,7 +110,7 @@ h1{
 
 .form button:hover{
     transform:translateY(-3px);
-    box-shadow:0 10px 20px rgba(0,114,255,.4);
+    box-shadow:0 10px 20px rgba(26, 129, 255, 0.4);
 }
 
 /* ===============================
